@@ -4,5 +4,5 @@ void setup() {
 
 void loop() {
   Serial.println("HELLO");
-  delay(3000);
+  delay(10000);
 }
